@@ -10,9 +10,14 @@ Most commonly used css properties:
 
 ```css
 .selector {
-  
+  width: 200px;
+  height: 200px;
+  background: red; // or hex code or rgb code, etc
+  color: white;
 }
 ```
+
+There's no limit to what you can do -- you could even animate your Result!
 
 ### Recipes
 #### Add drop shadows to Pokémon sprites
