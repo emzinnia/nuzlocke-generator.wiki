@@ -6,6 +6,13 @@ The first recommendation is to use Right-Click > Inspect in order to see the str
 
 ![](https://user-images.githubusercontent.com/4407518/36299396-fa678a76-12b9-11e8-9b52-2241da6ee0aa.png)
 
+Most commonly used css properties:
+
+```css
+.selector {
+  
+}
+```
 
 ### Recipes
 #### Add drop shadows to Pokémon sprites
@@ -28,4 +35,14 @@ The first recommendation is to use Right-Click > Inspect in order to see the str
 }
 ```
 
-Note: this would also work with `data-species="Raichu"`, etc
+Here, we target all Electric typed containers, select the image, and apply a skew to them.
+
+![](https://user-images.githubusercontent.com/4407518/36299673-64cdd34c-12bb-11e8-8a33-a4aaa9c5d9bc.png)
+
+```css
+.pokemon-container[data-types*="Electric"] .pokemon-image {
+    transform: skew(-20deg);
+}
+```
+
+Note: this would also work with `data-species="Raichu"`, etc. [Read about the attribute selector format.](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors)
