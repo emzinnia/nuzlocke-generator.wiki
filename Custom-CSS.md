@@ -4,8 +4,7 @@ Writing custom CSS is fairly straightforward, but there a couple of gotchas. If 
 
 The first recommendation is to use Right-Click > Inspect in order to see the structure of the HTML. It may not always be in sync with this document, as a word of warning, or some of the settings you're using may change the structure itself. Also note that if you are using a theme other than `Default Dark`, you may run into [specificity issues](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity), which can be a PITA.
 
-.container
-   
+![](https://user-images.githubusercontent.com/4407518/36299396-fa678a76-12b9-11e8-9b52-2241da6ee0aa.png)
 
 
 ### Recipes
