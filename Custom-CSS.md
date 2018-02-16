@@ -17,3 +17,15 @@ The first recommendation is to use Right-Click > Inspect in order to see the str
    filter: drop-shadow(0 0 4px black)
 }
 ```
+
+#### Target a specific Pokemon, or set of Pokemon
+
+![](https://user-images.githubusercontent.com/4407518/36299487-6cf29db0-12ba-11e8-9722-5ca888bf6b4d.png)
+
+```css
+.pokemon-container[data-nickname="Zappos"] {
+   transform: rotate(180deg); 
+}
+```
+
+Note: this would also work with `data-species="Raichu"`, etc
